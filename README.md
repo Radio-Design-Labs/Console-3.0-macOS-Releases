@@ -1,17 +1,23 @@
+
 # RDL Console 3 — macOS
 
 Official macOS releases for RDL Console 3.
 
 ## macOS Download
 
-The official macOS version of RDL Console 3 is currently being prepared for release.
+Download the latest version of RDL Console 3 from the RDL website.
 
-RDL Console 3 for macOS supports Apple Silicon (ARM64).
+## Platform Compatibility
 
-## Windows Download
+- Apple Silicon (ARM64)
+- Native macOS application
+- Digitally signed using an Apple Developer ID Application certificate
+- Notarized by Apple
 
-Windows releases are available through the RDL website and the [official Windows release repository](https://github.com/Radio-Design-Labs/Console-3.0-Releases).
+## Automatic Updates
 
-## Download Statistics
+RDL Console 3 includes a built-in automatic update system. Once the official macOS application is installed, subsequent production updates are delivered through the application.
 
-Download statistics are maintained in the [official RDL Console 3 release repository](https://github.com/Radio-Design-Labs/Console-3.0-Releases).
+## Windows Releases and Download Statistics
+
+Windows releases and combined Windows and macOS installer download statistics are available in the [RDL Console 3 release repository](https://github.com/Radio-Design-Labs/Console-3.0-Releases).
